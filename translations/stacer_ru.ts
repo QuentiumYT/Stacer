@@ -690,7 +690,7 @@
     <message>
         <location filename="../stacer/Pages/Processes/processes_page.cpp" line="30"/>
         <source>%CPU</source>
-        <translation type="unfinished"></translation>
+        <translation>%ЦП</translation>
     </message>
     <message>
         <location filename="../stacer/Pages/Processes/processes_page.cpp" line="31"/>
