@@ -85,7 +85,7 @@ sudo apt install stacer
 ```
 Run: `stacer`
 
-### Fedora (.rpm)
+### Fedora/Centos/Rhel/openSUSE (.rpm)
 
 1. Download the `.rpm` package from [Stacer releases](https://github.com/QuentiumYT/Stacer/releases).
 2. Install:
@@ -94,12 +94,14 @@ Run: `stacer`
    ```
 3. Run: `stacer`
 
-### Fedora (DNF)
+### Fedora/Centos/Rhel/openSUSE (DNF)
 
-⚠️ Not up to date, this fork has not been accepted yet.
+⚠️ Not up to date, this fork has not been accepted yet to official Fedora repositories.
 Old stacer (version 1.1.0) is available up to Fedora 42.
 
+You can however use the [COPR](https://copr.fedorainfracloud.org/coprs/quentium/Stacer) repository to get the latest version:
 ```bash
+sudo dnf copr enable quentium/Stacer
 sudo dnf install stacer
 ```
 Run: `stacer`
